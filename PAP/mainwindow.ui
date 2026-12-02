@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLineEdit" name="poda_st_dij_izk">
+    <property name="geometry">
+     <rect>
+      <x>330</x>
+      <y>140</y>
+      <width>51</width>
+      <height>24</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="poda_priimek">
+    <property name="geometry">
+     <rect>
+      <x>330</x>
+      <y>190</y>
+      <width>71</width>
+      <height>24</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="poda_ime">
+    <property name="geometry">
+     <rect>
+      <x>330</x>
+      <y>240</y>
+      <width>113</width>
+      <height>24</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn_nov_dijak">
+    <property name="geometry">
+     <rect>
+      <x>170</x>
+      <y>300</y>
+      <width>80</width>
+      <height>24</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>nov dijak</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_st_dij_izk">
+    <property name="geometry">
+     <rect>
+      <x>180</x>
+      <y>150</y>
+      <width>111</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>st dijaske izkaznice</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_priimek">
+    <property name="geometry">
+     <rect>
+      <x>180</x>
+      <y>200</y>
+      <width>111</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>priimek</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_ime">
+    <property name="geometry">
+     <rect>
+      <x>180</x>
+      <y>250</y>
+      <width>111</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>ime</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <widget class="QMenu" name="menumeni">
+    <property name="title">
+     <string>meni</string>
+    </property>
+    <addaction name="action_nov_dijak"/>
+    <addaction name="action_uredi_dijaka"/>
+    <addaction name="action_izbrisi_dijaka"/>
+   </widget>
+   <widget class="QMenu" name="menu_uredi">
+    <property name="title">
+     <string>uredi</string>
+    </property>
+    <addaction name="actiondijaka"/>
+   </widget>
+   <widget class="QMenu" name="menu_pogled">
+    <property name="title">
+     <string>pogled</string>
+    </property>
+    <addaction name="actionosvezi"/>
+   </widget>
+   <widget class="QMenu" name="menu_pomoc">
+    <property name="title">
+     <string>pomoc</string>
+    </property>
+    <addaction name="actiono_programu"/>
+   </widget>
+   <widget class="QMenu" name="menudatoteka">
+    <property name="title">
+     <string>datoteka</string>
+    </property>
+    <addaction name="actionshrani"/>
+    <addaction name="actionodpri"/>
+    <addaction name="actionizhod"/>
+   </widget>
+   <addaction name="menumeni"/>
+   <addaction name="menudatoteka"/>
+   <addaction name="menu_uredi"/>
+   <addaction name="menu_pogled"/>
+   <addaction name="menu_pomoc"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="action_nov_dijak">
+   <property name="text">
+    <string>nov dijak</string>
+   </property>
+  </action>
+  <action name="action_uredi_dijaka">
+   <property name="text">
+    <string>uredi dijaka</string>
+   </property>
+  </action>
+  <action name="action_izbrisi_dijaka">
+   <property name="text">
+    <string>izbrisi dijaka</string>
+   </property>
+  </action>
+  <action name="actionshrani">
+   <property name="text">
+    <string>shrani</string>
+   </property>
+  </action>
+  <action name="actionodpri">
+   <property name="text">
+    <string>odpri</string>
+   </property>
+  </action>
+  <action name="actionizhod">
+   <property name="text">
+    <string>izhod</string>
+   </property>
+  </action>
+  <action name="actionosvezi">
+   <property name="text">
+    <string>osvezi</string>
+   </property>
+  </action>
+  <action name="actiono_programu">
+   <property name="text">
+    <string>o programu</string>
+   </property>
+  </action>
+  <action name="actiondijaka">
+   <property name="text">
+    <string>dijaka</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
